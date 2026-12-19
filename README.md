@@ -62,6 +62,7 @@ Task36_JWT_Auth/
 │   ├── package.json
 │   └── vite.config.js
 ├── docs/
+│   ├── live-ui-authenticated.png
 │   ├── ui-authenticated.png
 │   └── ui-mobile.png
 ├── .gitignore
@@ -280,6 +281,7 @@ Then open `http://localhost:5173` in your browser.
 
 ## Live Deployment URLs
 
-- **Frontend (Vercel):** _Pending deployment_
-- **Backend (Render):** _Pending deployment_
-- **Backend Health Check:** _Pending deployment_
+- **Frontend (Vercel):** https://ashish-task36-jwt-auth.vercel.app
+- **Backend (Render):** https://ashish-task36-jwt-auth.onrender.com
+- **Backend Health Check:** https://ashish-task36-jwt-auth.onrender.com/
+- **GitHub Repository:** https://github.com/ashishsahoo18/Ashish_Task36
